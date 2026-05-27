@@ -1,8 +1,3 @@
----
-title: Titan Cold Plunge Long Term Review
-description: An honest long-term review of the Titan Cold Plunge system after months of daily cold therapy use. Covers water chiller performance, ice bath consistency, recovery results, and maintenance.
-keywords: titan cold plunge, titan wellness, cold plunge, ice bath, water chiller, cold therapy, recovery, sauna, contrast therapy, cold water immersion, cold plunge system, cold plunge tub
----
 
 # Titan Cold Plunge Long Term Review
 
